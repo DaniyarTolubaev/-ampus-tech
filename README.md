@@ -66,8 +66,8 @@ Campus Essentials also calls Campus Tech GET /api/products.
 
 ## Assignment details
 
-- Student ID: TODO
-- Partner student ID: TODO
+- Student ID: 73588
+- Partner student ID: 73495
 - Partner GitHub repository: https://github.com/vistula-team-project-73495/campus-essentials
 - Campus Tech deployed URL: https://campus-tech-daniyar.onrender.com
 - Partner deployed application URL: https://campus-essentials-frontend.onrender.com/
