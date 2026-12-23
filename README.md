@@ -70,6 +70,7 @@ Campus Essentials also calls Campus Tech GET /api/products.
 - Partner student ID: TODO
 - Partner GitHub repository: https://github.com/vistula-team-project-73495/campus-essentials
 - Campus Tech deployed URL: https://campus-tech-daniyar.onrender.com
-- Partner deployed URL: https://campus-essentials-1.onrender.com/
+- Partner deployed application URL: https://campus-essentials-frontend.onrender.com/
+- Partner REST API URL: https://campus-essentials-1.onrender.com/api/products
 
 Add screenshots of the local and partner product sections after deployment and API integration.
