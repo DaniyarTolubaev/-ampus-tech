@@ -51,6 +51,7 @@ app.py                 HTTP routes, HTML rendering, and partner API client
 campus_store.py        SQLite database operations
 templates/             Web page templates
 static/style.css       Page styles
+screenshots/           Screenshots of the REST API and integrated catalog
 campus_tech.sqlite3    Created automatically when the app starts
 ```
 
@@ -70,7 +71,14 @@ Campus Essentials also calls Campus Tech GET /api/products.
 - Partner student ID: 73495
 - Partner GitHub repository: https://github.com/vistula-team-project-73495/campus-essentials
 - Campus Tech deployed URL: https://campus-tech-daniyar.onrender.com
+- Campus Tech REST API URL: https://campus-tech-daniyar.onrender.com/api/products
 - Partner deployed application URL: https://campus-essentials-frontend.onrender.com/
 - Partner REST API URL: https://campus-essentials-1.onrender.com/api/products
 
-Add screenshots of the local and partner product sections after deployment and API integration.
+## Screenshots
+
+The first image shows the Campus Tech REST API returning local products. The second shows the Campus Tech web interface with local and partner products displayed in separate sections.
+
+![Campus Tech REST API response](screenshots/campus-tech-api.png)
+
+![Campus Tech with local and partner product catalogs](screenshots/campus-tech-with-partner.png)
