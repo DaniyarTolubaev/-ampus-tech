@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus Tech · Catalog</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><h1>Campus Tech</h1><p>Technology and accessories · <a class="api-link" href="/api/products">Browse our REST API</a></p></header>
+<main class="wrap"><div class="grid"><section class="panel"><h2>Our products</h2>
+<form class="form" method="post" action="/products"><label>Product name<input name="name" maxlength="120" required></label><label>Description<textarea name="description" maxlength="1000"></textarea></label><label>Price<input name="price" type="number" min="0" step="0.01" required></label><label>Category<input name="category" value="Accessories" maxlength="80" required></label><button class="button">Add product</button></form>
+{{OUR_PRODUCTS}}</section>
+<section class="panel"><h2>Partner products</h2>{{PARTNER_NOTICE}}{{PARTNER_PRODUCTS}}</section></div></main></body></html>

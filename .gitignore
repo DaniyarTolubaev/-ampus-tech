@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+campus_tech.sqlite3
+.DS_Store
+.env
